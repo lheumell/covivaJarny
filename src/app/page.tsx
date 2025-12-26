@@ -5,7 +5,7 @@ import Reassurance from "../components/sections/Reassurance";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[color:var(--bg-soft)] text-[color:var(--brand-dark)] font-sans">
+    <div className="min-h-screen bg-[color:var(--bg-soft)] text-[color:var(--brand-dark)] font-sans overflow-x-hidden">
       {/* <header className="border-b border-black/5 bg-transparent">
         <Container className="flex items-center justify-center py-6">
             

@@ -10,29 +10,35 @@ type Service = {
 
 const services: Service[] = [
   {
-    title: "Aide au quotidien",
+    title: "Aide a domicile",
     benefit: "Présence fiable pour les repas, le lever et chaque geste qui rassure.",
     href: "/services/aide-quotidienne",
     icon: "🧡",
   },
   {
-    title: "Accompagnement extérieur",
-    benefit: "Sorties sereines pour rendez-vous, courses ou promenade en toute sécurité.",
-    href: "/services/accompagnement",
+    title: "Aide menagère",
+    benefit: "Un intérieur propre et ordonné, sans stress ni contrainte pour vous.",
+    href: "/services/menage",
     icon: "👟",
   },
   {
-    title: "Soutien aux aidants",
-    benefit: "Relais de confiance pour souffler, avec un suivi clair et régulier.",
-    href: "/services/soutien-aidants",
-    icon: "🤗",
+    title: "Livraison de repas",
+    benefit: "Repas équilibrés, adaptés et livrés directement à domicile.",
+    href: "/services/livraison-repas",
+    icon: "🍽️",
   },
   {
-    title: "Veille et vigilance",
-    benefit: "Passages programmés et alertes rapides pour rester informé en temps réel.",
-    href: "/services/veille",
-    icon: "👁️",
+    title: "Accompagnement vehiculé",
+    benefit: "Transports sûrs et confortables pour rendez-vous médicaux et sorties.",
+    href: "/services/accompagnement-vehicule",
+    icon: "🚗",
+  }, {
+    title: "Teleassistance",
+    benefit: "Assistance à distance pour une sécurité et une tranquillité d'esprit accrues.",
+    href: "/services/teleassistance",
+    icon: "📞",
   },
+
 ];
 
 const Services = () => {
