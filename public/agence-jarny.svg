@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Agence Coviva Jarny</title>
+  <desc id="desc">Visuel de remplacement pour la photo du magasin Coviva Jarny.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2822" />
+      <stop offset="50%" stop-color="#115f49" />
+      <stop offset="100%" stop-color="#0c3a2f" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.14)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.05)" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad)" />
+  <rect x="120" y="120" width="960" height="560" rx="28" ry="28" fill="url(#glass)" stroke="rgba(255,255,255,0.16)" stroke-width="4" />
+  <rect x="160" y="160" width="880" height="480" rx="20" ry="20" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+  <circle cx="250" cy="190" r="12" fill="#f7a417" />
+  <circle cx="290" cy="190" r="12" fill="#fcc214" />
+  <circle cx="330" cy="190" r="12" fill="#177a66" />
+  <text x="200" y="320" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#ffffff">AGENCE COVIVA JARNY</text>
+  <text x="200" y="400" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="600" fill="#fcc214">Depuis 2019, votre soutien à domicile</text>
+  <text x="200" y="460" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="600" fill="#fcc214">de qualité.</text>
+  <text x="200" y="540" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="rgba(255,255,255,0.85)">Remplacez ce visuel par la photo du magasin pour refléter l&apos;agence.</text>
+  <rect x="720" y="540" width="260" height="60" rx="12" ry="12" fill="#f7a417" opacity="0.85" />
+  <text x="740" y="582" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#0f2822">Photo magasin ici</text>
+</svg>

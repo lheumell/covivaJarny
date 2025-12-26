@@ -1,65 +1,85 @@
-import Image from "next/image";
+import Container from "../components/layout/Container";
+import Hero from "../components/sections/Hero";
+import Services from "../components/sections/Services";
+import Reassurance from "../components/sections/Reassurance";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <div className="min-h-screen bg-[color:var(--bg-soft)] text-[color:var(--brand-dark)] font-sans">
+      {/* <header className="border-b border-black/5 bg-transparent">
+        <Container className="flex items-center justify-center py-6">
+            
+         
+        </Container>
+      </header> */}
+
+      <main className="bg-gradient-to-br from-[#fff7e8] via-white to-[#fef1dd]">
+        <Hero />
+        <Services />
+        <Reassurance />
+
+       
+
+        <section id="contact" className="py-16 bg-transparent relative overflow-hidden bg-gradient-to-br from-[#fff7e8] via-white to-[#fef1dd] py-16 md:py-20">
+          <Container>
+            <div className="rounded-2xl border border-black/5 bg-white px-6 py-8 shadow-[0_18px_40px_-24px_rgba(0,0,0,0.35)] sm:px-8 max-w-3xl mx-auto">
+              <div className="space-y-2">
+                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[color:var(--brand-orange)]">
+                  Nous contacter
+                </p>
+                <h3 className="text-2xl font-bold text-[color:var(--brand-dark)]">Un simple échange pour comprendre votre besoin</h3>
+                <p className="text-sm text-[color:var(--muted)]">Sans engagement : on vous rappelle et on voit ensemble ce qui est le mieux pour vous.</p>
+              </div>
+
+              <form
+                className="mt-6 space-y-4"
+                action="https://formspree.io/f/mzzbblnn"
+                method="POST"
+              >
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-[1.1fr_1fr]">
+                  <input
+                    name="nom"
+                    required
+                    className="w-full rounded-xl border border-black/10 bg-white px-4 py-3 text-sm text-[color:var(--brand-dark)] shadow-inner shadow-black/5 focus:border-[color:var(--brand-green)] focus:outline-none"
+                    placeholder="Nom"
+                  />
+                  <input
+                    name="telephone"
+                    required
+                    className="w-full rounded-xl border border-black/10 bg-white px-4 py-3 text-sm text-[color:var(--brand-dark)] shadow-inner shadow-black/5 focus:border-[color:var(--brand-green)] focus:outline-none"
+                    placeholder="Téléphone"
+                    inputMode="tel"
+                    pattern="\\+?[0-9\\s\\.\\-]{6,}"
+                  />
+                </div>
+
+                <textarea
+                  name="message"
+                  rows={3}
+                  className="w-full rounded-xl border border-black/10 bg-white px-4 py-3 text-sm text-[color:var(--brand-dark)] shadow-inner shadow-black/5 focus:border-[color:var(--brand-green)] focus:outline-none"
+                  placeholder="Message (optionnel)"
+                />
+
+                <input type="hidden" name="_subject" value="Demande de rappel - Site Coviva Jarny" />
+
+                <button
+                  type="submit"
+                  className="inline-flex items-center justify-center rounded-full bg-[color:var(--brand-green)] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#0f5f4e]"
+                >
+                  Être rappelé
+                </button>
+              </form>
+            </div>
+          </Container>
+        </section>
       </main>
+
+      <footer className="border-t border-black/5 py-8">
+        <Container className="flex flex-col md:flex-row items-center justify-between gap-4">
+          <div className="text-sm text-[color:var(--muted)]">© {new Date().getFullYear()} Jarny — Local & Humain</div>
+          <div className="text-sm text-[color:var(--muted)]">Made with <span style={{ color: "var(--brand-orange)" }}>♥</span> in Jarny</div>
+        </Container>
+      </footer>
     </div>
   );
 }
